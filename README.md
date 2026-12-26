@@ -1,4 +1,4 @@
-# Time Series Analysis — Two Monthly FRED Series
+# Time Series Analysis  Two Monthly FRED Series
 
 Statistical analysis, adjustment and ARIMA modelling of two monthly economic indicators
 published by the **Federal Reserve Economic Data (FRED)**.
@@ -14,11 +14,11 @@ Two monthly indicators are analysed end to end: a US food-production index and a
 real-estate construction value. Both are strongly seasonal and non-stationary, so neither can
 be modelled directly by an ARMA process. The work answers three questions for each series:
 
-1. **What does the data say?** — descriptive statistics, decomposition, seasonality and
+1. **What does the data say?** - descriptive statistics, decomposition, seasonality and
    stationarity tests, and the modelling strategy they justify.
-2. **How should the series be adjusted?** — remove trend and seasonality, either by
+2. **How should the series be adjusted?** - remove trend and seasonality, either by
    deterministic functional forms or by differencing, with formal model selection.
-3. **What remains in the residuals?** — identify, estimate, select and validate candidate ARIMA
+3. **What remains in the residuals?** - identify, estimate, select and validate candidate ARIMA
    structures for what the adjustment leaves behind.
 
 A fourth section goes beyond the assignment: the competing adjustment methods are compared on
